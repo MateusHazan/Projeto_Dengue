@@ -1,0 +1,10 @@
+path: data
+train: images/train
+val: images/val
+
+names:
+  0: agua_parada
+  1: caixa_dagua_aberta
+  2: pneu_com_agua
+  3: laje_com_agua
+
